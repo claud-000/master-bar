@@ -1,0 +1,13 @@
+{
+  "name": "master-bar",
+  "description": "A prompt-box bar: context and usage-limit rings, prompt-cache warmth, and a Master prompt button.",
+  "owner": {
+    "name": "master-bar"
+  },
+  "plugins": [
+    {
+      "name": "master-bar",
+      "source": "./"
+    }
+  ]
+}
